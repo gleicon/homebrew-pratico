@@ -1,6 +1,6 @@
 cask "pratico" do
-  version "0.5.2"
-  sha256 "3c1e5b020e65f747e0d7351d8011447e01dd38a7dc9d4cd555a3d3beee3dabca"
+  version "0.5.3"
+  sha256 "9c385152cb04e97530f345b1d46defa4b37af34534e45a95995d2087db8090a3"
 
   url "https://github.com/gleicon/pratico/releases/download/v#{version}/Pratico-#{version}.dmg"
   name "Pratico"
